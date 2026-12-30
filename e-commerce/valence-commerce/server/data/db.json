@@ -1,0 +1,1390 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "brand": "VALENCE®",
+    "seededAt": "2026-12-30T11:41:59.008Z"
+  },
+  "products": [
+    {
+      "id": "prod-vl-01",
+      "slug": "monolith-01-headphones",
+      "sku": "VL-01",
+      "name": "MONOLITH-01 Reference Headphones",
+      "tagline": "Planar magnetic studio acoustics milled from solid Grade-5 billet aluminum.",
+      "category": "Audio",
+      "priceUSD": 649,
+      "compareAtPriceUSD": 749,
+      "badge": "FLAGSHIP",
+      "stock": 24,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Obsidian Matte",
+          "hex": "#141416",
+          "priceDelta": 0,
+          "skuSuffix": "-BLK"
+        },
+        {
+          "name": "Raw Titanium",
+          "hex": "#A6A8AD",
+          "priceDelta": 40,
+          "skuSuffix": "-TI"
+        },
+        {
+          "name": "Signal Edition",
+          "hex": "#FF4D00",
+          "priceDelta": 60,
+          "skuSuffix": "-SIG"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1602748152623-8ac49e9887c8?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "CNC 6061-T6 aluminum yokes, lambskin acoustic pads, carbon headband",
+        "Weight": "284 g",
+        "Battery": "68 hours continuous (ANC off) / 52 hours (Adaptive ANC on)",
+        "Connectivity": "Lossless 2.4GHz USB-C dongle, Bluetooth 5.4 (aptX Lossless), 3.5mm TRS",
+        "Latency": "0.15 ms (wired) / 14 ms (RF lossless)",
+        "Driver": "50 mm custom planar magnetic array, 5Hz–45kHz",
+        "Isolation": "Hybrid 6-mic Adaptive ANC (-44 dB peak)",
+        "Charging": "USB-C fast charge (10 min = 8 hours)",
+        "Warranty": "2-Year Precision Hardware Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "68h",
+          "label": "Battery"
+        },
+        {
+          "value": "284g",
+          "label": "Mass"
+        },
+        {
+          "value": "0.15ms",
+          "label": "Latency"
+        }
+      ],
+      "description": "Engineered in Zurich without a single visible plastic seam, MONOLITH-01 pairs ultra-thin dual-sided planar magnetic diaphragms with zero-resonance acoustic chambers. Every hinge pivots on sealed steel bearings rated to 150,000 articulation cycles.",
+      "inTheBox": [
+        "MONOLITH-01 Reference Headphones",
+        "Ballistic nylon flight case with magnetic clasp",
+        "2.4GHz USB-C lossless telemetry dongle",
+        "1.5 m braided OFC 3.5 mm balanced cable",
+        "USB-C to USB-C charging tether (1.2 m)",
+        "Serialized calibration certificate"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl01-1",
+          "userId": "usr-customer-1",
+          "author": "Alex Mercer",
+          "roleLabel": "Verified Owner",
+          "rating": 5,
+          "title": "Mastering-grade clarity in a travel silhouette",
+          "comment": "The transient speed on the planar drivers embarrasses headphones twice the price. Build tolerance is dead silent—no creaking, zero clamp fatigue after 6-hour editing blocks.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-12T06:10:00.000Z"
+        },
+        {
+          "id": "rev-vl01-2",
+          "userId": "usr-seed-2",
+          "author": "Elena Sato",
+          "roleLabel": "Sound Designer",
+          "rating": 5,
+          "title": "Low-end extension is surgically tight",
+          "comment": "Used these straight off the USB-C dongle on location in Tokyo. Sub-bass hits cleanly without bleeding into the vocal mids, and the rotary volume wheel feels like a Leica lens ring.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-21T10:45:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 2,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-02",
+      "slug": "kinetic-2-earbuds",
+      "sku": "VL-02",
+      "name": "KINETIC-2 Spatial Earbuds",
+      "tagline": "Hybrid solid-state MEMS in-ear monitors housed in bead-blasted steel.",
+      "category": "Audio",
+      "priceUSD": 279,
+      "compareAtPriceUSD": 329,
+      "badge": "NEW",
+      "stock": 58,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Graphite",
+          "hex": "#222328",
+          "priceDelta": 0,
+          "skuSuffix": "-GRP"
+        },
+        {
+          "name": "Ceramic White",
+          "hex": "#EAEAE4",
+          "priceDelta": 0,
+          "skuSuffix": "-CER"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1495305379050-64540d6ee95d?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "PVD-coated stainless steel vault, biocompatible matte resin shells",
+        "Weight": "4.8 g per monitor / 62 g charging vault",
+        "Battery": "10.5 hours buds / 42 hours total with vault",
+        "Connectivity": "Bluetooth 5.4, multipoint 3-device, ultra-wideband dock relay",
+        "Latency": "0.2 ms internal DSP / 22 ms low-latency game mode",
+        "Driver": "Dual-way: 10 mm titanium dynamic + solid-state piezo MEMS tweeter",
+        "Ingress": "IP55 sweat & particulate resistance",
+        "Charging": "USB-C PD + Qi2 magnetic induction",
+        "Warranty": "2-Year Precision Hardware Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "42h",
+          "label": "Total"
+        },
+        {
+          "value": "4.8g",
+          "label": "Per Bud"
+        },
+        {
+          "value": "0.2ms",
+          "label": "DSP Link"
+        }
+      ],
+      "description": "KINETIC-2 strips away bloated stems in favor of an ergonomic acoustic pod machined around a hybrid MEMS micro-tweeter. The weighted stainless charging vault opens with a precision-damped mechanical latch.",
+      "inTheBox": [
+        "KINETIC-2 Earbuds (L/R)",
+        "Bead-blasted steel charging vault",
+        "5 pairs medical-grade silicone & memory foam tips",
+        "Braided USB-C short tether (0.3 m)",
+        "Quick telemetry manual"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl02-1",
+          "userId": "usr-seed-3",
+          "author": "Marcus Lindqvist",
+          "roleLabel": "Verified Owner",
+          "rating": 5,
+          "title": "Micro-detail rivaling wired IEMs",
+          "comment": "MEMS tweeters give cymbals and room air genuine separation. The case latch is absurdly satisfying and disappears into a jacket pocket.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-18T03:35:00.000Z"
+        },
+        {
+          "id": "rev-vl02-2",
+          "userId": "usr-seed-4",
+          "author": "Priya Nair",
+          "roleLabel": "Industrial Architect",
+          "rating": 4,
+          "title": "Ultra-neutral tuning out of the box",
+          "comment": "Zero bloated bass hype. Took one star off only because I wish a carrying pouch was included for the polished steel case, otherwise phenomenal.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-24T14:00:00.000Z"
+        }
+      ],
+      "rating": 4.5,
+      "reviewCount": 2,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-03",
+      "slug": "resonance-4-speaker",
+      "sku": "VL-03",
+      "name": "RESONANCE-4 Field Speaker",
+      "tagline": "Directional waveguide near-field monitor with milled rotary encoder.",
+      "category": "Audio",
+      "priceUSD": 489,
+      "compareAtPriceUSD": null,
+      "badge": "LIMITED",
+      "stock": 8,
+      "featured": false,
+      "finishes": [
+        {
+          "name": "Anodized Black",
+          "hex": "#0F0F12",
+          "priceDelta": 0,
+          "skuSuffix": "-BLK"
+        },
+        {
+          "name": "Brushed Gunmetal",
+          "hex": "#52545B",
+          "priceDelta": 30,
+          "skuSuffix": "-GUN"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1602748152623-8ac49e9887c8?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Extruded 6 mm aluminum enclosure, perforated acoustic steel grille",
+        "Weight": "1.4 kg",
+        "Battery": "18 hours field operation (hot-swappable cell pack)",
+        "Connectivity": "Balanced XLR/TRS combo, AirPlay 2, Bluetooth 5.4, optical S/PDIF",
+        "Latency": "0.8 ms analog direct path",
+        "Amplification": "180 W Class-D tri-amp architecture (108 dB peak SPL)",
+        "Response": "28 Hz – 26 kHz (±1.5 dB)",
+        "Ingress": "IP54 studio & field splash seal",
+        "Warranty": "3-Year Studio Reference Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "108dB",
+          "label": "Peak SPL"
+        },
+        {
+          "value": "1.4kg",
+          "label": "Chassis"
+        },
+        {
+          "value": "28Hz",
+          "label": "Low End"
+        }
+      ],
+      "description": "Designed for both mastering desks and architectural living spaces, RESONANCE-4 channels twin passive force-canceling radiators through an internally braced aluminum monolith for distortion-free low end.",
+      "inTheBox": [
+        "RESONANCE-4 Field Speaker",
+        "Isolation elastomer desk cradle",
+        "100W braided GaN power brick",
+        "3.5 mm to balanced TRS reference lead",
+        "Acoustic placement guide"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl03-1",
+          "userId": "usr-seed-5",
+          "author": "Devon Reyes",
+          "roleLabel": "Audio Engineer",
+          "rating": 5,
+          "title": "Impossibly wide stereo image for one cabinet",
+          "comment": "Bought one for mobile mix checks and immediately ordered a second to pair in stereo. Zero cabinet resonance even pushed past 95 dB.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-15T08:20:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-04",
+      "slug": "slate-75-keyboard",
+      "sku": "VL-04",
+      "name": "SLATE-75 Mechanical Deck",
+      "tagline": "Gasket-mounted 75% CNC workstation deck with rapid-trigger Hall switches.",
+      "category": "Computing",
+      "priceUSD": 349,
+      "compareAtPriceUSD": 399,
+      "badge": "FLAGSHIP",
+      "stock": 31,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Stealth Carbon",
+          "hex": "#18181C",
+          "priceDelta": 0,
+          "skuSuffix": "-CRB"
+        },
+        {
+          "name": "Silver Bead-Blast",
+          "hex": "#C8C9CD",
+          "priceDelta": 25,
+          "skuSuffix": "-SLV"
+        },
+        {
+          "name": "Oxide Orange",
+          "hex": "#FF4D00",
+          "priceDelta": 45,
+          "skuSuffix": "-OXD"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1636858507939-acc6b17bda52?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1649920762860-c029396983bb?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "CNC anodized aluminum top/bottom, brass internal acoustic weight",
+        "Weight": "1.65 kg",
+        "Battery": "5200 mAh cell — up to 240 hours (backlight dim)",
+        "Connectivity": "USB-C 8KHz wired, 2.4GHz HyperLink RF, 3× Bluetooth 5.3",
+        "Latency": "0.1 ms scan / 8000 Hz true polling",
+        "Switches": "VALENCE Linear Magnetic Hall-Effect (0.1–4.0 mm adjustable)",
+        "Keycaps": "Double-shot PBT matte legends (Cherry profile)",
+        "Encoder": "Knurled steel optical volume & timeline dial",
+        "Warranty": "3-Year Mechanical Chassis Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "8000Hz",
+          "label": "Polling"
+        },
+        {
+          "value": "1.65kg",
+          "label": "Alloy"
+        },
+        {
+          "value": "0.1ms",
+          "label": "Actuation"
+        }
+      ],
+      "description": "Machined from a 4.8 kg solid block of aluminum down to a razor-sharp 1.65 kg chassis, SLATE-75 delivers damped marble acoustics and per-key adjustable magnetic actuation configurable directly via WebHID.",
+      "inTheBox": [
+        "SLATE-75 Mechanical Deck",
+        "Coiled matte black USB-C aviator cable",
+        "Anodized switch & keycap puller",
+        "4 spare magnetic linear switches",
+        "Mac/Windows modifier legend kit"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl04-1",
+          "userId": "usr-customer-1",
+          "author": "Alex Mercer",
+          "roleLabel": "Verified Owner",
+          "rating": 5,
+          "title": "Endgame tactile precision",
+          "comment": "Replaced a custom group-buy board twice the cost. The brass bottom weight kills all hollow ping and the magnetic dial sits right where your pinky lands.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-08T04:40:00.000Z"
+        },
+        {
+          "id": "rev-vl04-2",
+          "userId": "usr-seed-6",
+          "author": "Hannah Kowalski",
+          "roleLabel": "Systems Engineer",
+          "rating": 5,
+          "title": "Zero software bloat, pure industrial feel",
+          "comment": "WebHID remapping took 30 seconds on Linux. Typing at 130 WPM feels effortless and the bead-blasted finish resists fingerprints completely.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-25T12:15:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 2,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-05",
+      "slug": "core-x-compute-node",
+      "sku": "VL-05",
+      "name": "CORE-X Modular Compute Node",
+      "tagline": "Whisper-silent vapor-chamber workstation with tool-less expansion rails.",
+      "category": "Computing",
+      "priceUSD": 1899,
+      "compareAtPriceUSD": 2199,
+      "badge": "FLAGSHIP",
+      "stock": 6,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Obsidian CNC",
+          "hex": "#0C0C0E",
+          "priceDelta": 0,
+          "skuSuffix": "-OBS"
+        },
+        {
+          "name": "Raw Billet",
+          "hex": "#8F939A",
+          "priceDelta": 100,
+          "skuSuffix": "-BIL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Monoblock extruded aluminum fin stack, magnetic mesh filters",
+        "Weight": "4.1 kg",
+        "Power": "140 W sustained envelope / integrated 450 W GaN PSU",
+        "Connectivity": "3× Thunderbolt 5 (120 Gbps), 10GbE RJ45, HDMI 2.1, Wi-Fi 7",
+        "Acoustics": "14 dBA idle / 26 dBA peak thermal load",
+        "Processor": "16-Core Neural-Accelerated Compute Blade (64 GB LPDDR5X)",
+        "Storage": "2 TB PCIe Gen5 NVMe (2× tool-less expansion bays)",
+        "Dimensions": "198 × 198 × 142 mm (5.5 L footprint)",
+        "Warranty": "3-Year Enterprise Replacement Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "140W",
+          "label": "Sustained"
+        },
+        {
+          "value": "14dB",
+          "label": "Acoustic"
+        },
+        {
+          "value": "120Gbps",
+          "label": "TB5 Bus"
+        }
+      ],
+      "description": "A 5.5-liter industrial compute monolith that renders 8K timelines and local foundation models in near silence. Slide off the single-thumb latch to swap NVMe storage blades in under ten seconds.",
+      "inTheBox": [
+        "CORE-X Modular Compute Node",
+        "Braided C13 mains power cable",
+        "Torx-T6 magnetic service driver",
+        "2× thermal pad spare strips",
+        "Calibration & burn-in test sheet"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl05-1",
+          "userId": "usr-seed-7",
+          "author": "Kenji Takahashi",
+          "roleLabel": "ML Researcher",
+          "rating": 5,
+          "title": "Dead silent even under overnight quantization runs",
+          "comment": "Sits two feet from my studio condenser mic and never leaks fan noise. Thunderbolt 5 transfers multi-gigabyte checkpoints instantaneously.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-16T02:55:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-06",
+      "slug": "vector-32-display",
+      "sku": "VL-06",
+      "name": "VECTOR-32 Reference Display",
+      "tagline": "32-inch 6K nano-matte panel suspended on a counter-balanced steel arm.",
+      "category": "Computing",
+      "priceUSD": 1299,
+      "compareAtPriceUSD": null,
+      "badge": "NEW",
+      "stock": 14,
+      "featured": false,
+      "finishes": [
+        {
+          "name": "Space Graphite",
+          "hex": "#1D1E22",
+          "priceDelta": 0,
+          "skuSuffix": "-GRP"
+        },
+        {
+          "name": "Satin Aluminum",
+          "hex": "#B6B8BE",
+          "priceDelta": 0,
+          "skuSuffix": "-ALU"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1593300806914-e1884ba37524?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1666771410255-158c17cf8ff8?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Bead-blasted aluminum bezel, machined steel counter-balance hinge",
+        "Weight": "6.8 kg (panel) / 10.2 kg (with stand)",
+        "Panel": "31.5\" 6K IPS-Black (6016 × 3384), nano-etched anti-glare",
+        "Connectivity": "Thunderbolt 4 (140W host PD), HDMI 2.1, DisplayPort 2.1, 4× USB-C hub",
+        "Refresh": "120 Hz adaptive variable refresh",
+        "Color": "99.8% DCI-P3, 100% sRGB, ΔE < 0.7 factory calibrated",
+        "Brightness": "650 nits SDR / 1200 nits HDR peak (Mini-LED 1152 zones)",
+        "Ergonomics": "Height, tilt, swivel, 90° vertical pivot, VESA 100×100",
+        "Warranty": "3-Year Zero-Dead-Pixel Guarantee"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "6K",
+          "label": "Nano-Matte"
+        },
+        {
+          "value": "120Hz",
+          "label": "Refresh"
+        },
+        {
+          "value": "99.8%",
+          "label": "DCI-P3"
+        }
+      ],
+      "description": "Razor-uniform 3 mm bezels frame a factory-calibrated 6K canvas etched at the nanometer scale to obliterate studio reflections without sacrificing micro-contrast or typographic sharpness.",
+      "inTheBox": [
+        "VECTOR-32 Reference Display",
+        "Machined counter-balance desk stand",
+        "Thunderbolt 4 active braided cable (1.8 m)",
+        "Magnetic microfiber nano-glass cloth",
+        "Individual spectrophotometer report"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl06-1",
+          "userId": "usr-seed-8",
+          "author": "Sofia Morales",
+          "roleLabel": "Principal Designer",
+          "rating": 5,
+          "title": "Typography looks printed on matte paper",
+          "comment": "The nano-matte coating kills overhead skylight glare cleanly while keeping blacks deep and neutral. Single-cable 140W power cleans up my whole desk.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-20T09:30:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-07",
+      "slug": "optic-1-spatial-headset",
+      "sku": "VL-07",
+      "name": "OPTIC-1 Spatial Headset",
+      "tagline": "Featherweight magnesium mixed-reality visor with dual 4K micro-OLED stacks.",
+      "category": "Spatial",
+      "priceUSD": 1499,
+      "compareAtPriceUSD": 1699,
+      "badge": "FLAGSHIP",
+      "stock": 9,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Matte Obsidian",
+          "hex": "#121215",
+          "priceDelta": 0,
+          "skuSuffix": "-OBS"
+        },
+        {
+          "name": "Lunar Titanium",
+          "hex": "#B9BCC2",
+          "priceDelta": 80,
+          "skuSuffix": "-TI"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Thixomolded magnesium frame, curved Gorilla Glass visor, woven knit strap",
+        "Weight": "215 g (headset only, external puck tethered)",
+        "Battery": "3.5 hours external pocket pack (hot-swappable USB-C PD)",
+        "Connectivity": "Wi-Fi 7, Bluetooth 5.4, direct DisplayPort-over-USB-C",
+        "Latency": "11 ms photon-to-photon color passthrough",
+        "Displays": "Dual 1.3\" 4K micro-OLED pancake optics (120 Hz, 100° FOV)",
+        "Tracking": "6DoF inside-out optical + dual 120Hz eye tracking IR cams",
+        "Audio": "Beamformed directional near-ear acoustic drivers",
+        "Warranty": "2-Year Optical & Sensor Calibration Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "4K/eye",
+          "label": "Micro-OLED"
+        },
+        {
+          "value": "215g",
+          "label": "Headset"
+        },
+        {
+          "value": "11ms",
+          "label": "Pass-Thru"
+        }
+      ],
+      "description": "Offloading thermal mass to a pocket-sized billet power puck lets OPTIC-1 achieve an astonishing 215-gram headset weight—wearable for full workdays with zero cheekbone fatigue and razor-sharp virtual monitors.",
+      "inTheBox": [
+        "OPTIC-1 Spatial Headset",
+        "Pocket lithium-silicon compute & battery puck",
+        "Magnetic braided tether cable (1.4 m)",
+        "Two ergonomic magnetic light seals (S/M & M/L)",
+        "Hard-shell travel vault"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl07-1",
+          "userId": "usr-seed-9",
+          "author": "Liam O’Connor",
+          "roleLabel": "3D Technical Artist",
+          "rating": 5,
+          "title": "Finally light enough for a 4-hour CAD review",
+          "comment": "Every other spatial headset hurts after 30 minutes. At 215 grams I literally forget OPTIC-1 is on, and 10pt code text is tack sharp across the virtual display.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-19T08:40:00.000Z"
+        },
+        {
+          "id": "rev-vl07-2",
+          "userId": "usr-seed-10",
+          "author": "Arjun Mehta",
+          "roleLabel": "Product Lead",
+          "rating": 5,
+          "title": "Passthrough latency feels physically native",
+          "comment": "Checked messages on my phone through the visor with zero smear or warping. Hardware build looks like aerospace optical instrumentation.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-27T06:50:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 2,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-08",
+      "slug": "prism-lite-glasses",
+      "sku": "VL-08",
+      "name": "PRISM-LITE Optical Glasses",
+      "tagline": "46-gram monochrome waveguide AR eyewear with titanium flex temples.",
+      "category": "Spatial",
+      "priceUSD": 599,
+      "compareAtPriceUSD": null,
+      "badge": "NEW",
+      "stock": 42,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Carbon Slate",
+          "hex": "#1B1C20",
+          "priceDelta": 0,
+          "skuSuffix": "-CSL"
+        },
+        {
+          "name": "Smoked Graphite",
+          "hex": "#332F2B",
+          "priceDelta": 20,
+          "skuSuffix": "-SMK"
+        },
+        {
+          "name": "Signal Temple",
+          "hex": "#FF4D00",
+          "priceDelta": 35,
+          "skuSuffix": "-SIG"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Beta-titanium temples, carbon-infused nylon front chassis",
+        "Weight": "46 g (prescription insert ready)",
+        "Battery": "12 hours active heads-up telemetry / 72 hours standby",
+        "Connectivity": "Bluetooth 5.4 Low Energy, dual beamforming mics",
+        "Brightness": "1800 nits monochrome emerald micro-LED waveguide",
+        "Latency": "8 ms head-locked HUD update",
+        "Controls": "Capacitive temple rail + silent piezoelectric haptic bridge",
+        "Ingress": "IP54 daily weather resistance",
+        "Warranty": "2-Year Precision Hardware Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "46g",
+          "label": "Frame"
+        },
+        {
+          "value": "1800nit",
+          "label": "Waveguide"
+        },
+        {
+          "value": "12h",
+          "label": "Runtime"
+        }
+      ],
+      "description": "Subtle enough to pass unnoticed in a boardroom, PRISM-LITE projects turn-by-turn navigation, live transcripts, and subtle biometric telemetry directly into your focal plane at 1800 nits with zero outward light leak.",
+      "inTheBox": [
+        "PRISM-LITE Optical Glasses",
+        "Slim magnetic charging case",
+        "Adjustable nose pad set (3 sizes)",
+        "USB-C charging cable",
+        "Optical wipe"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl08-1",
+          "userId": "usr-seed-11",
+          "author": "Chloe Laurent",
+          "roleLabel": "Verified Owner",
+          "rating": 5,
+          "title": "Zero awkward cyberpunk bulk",
+          "comment": "Wore these through Heathrow and an all-day conference. Nobody realized they were smart optics, and live translation captions worked flawlessly in sunlight.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-22T12:30:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-09",
+      "slug": "axis-m-rangefinder",
+      "sku": "VL-09",
+      "name": "AXIS-M Cinema Rangefinder",
+      "tagline": "Full-frame spatial capture camera with sapphire glass and LiDAR rangefinding.",
+      "category": "Spatial",
+      "priceUSD": 949,
+      "compareAtPriceUSD": 1099,
+      "badge": "LIMITED",
+      "stock": 11,
+      "featured": false,
+      "finishes": [
+        {
+          "name": "Black Brass",
+          "hex": "#101012",
+          "priceDelta": 0,
+          "skuSuffix": "-BRS"
+        },
+        {
+          "name": "Titanium Raw",
+          "hex": "#9D9FA5",
+          "priceDelta": 90,
+          "skuSuffix": "-TI"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Machined brass top plate, magnesium core, vulcanized grip wrap",
+        "Weight": "340 g (body only)",
+        "Battery": "540 shots CIPA / 110 min 4K120 recording",
+        "Connectivity": "USB-C 20Gbps SSD direct write, Wi-Fi 6E, Timecode sync",
+        "Sensor": "60 MP back-illuminated full-frame CMOS + dToF LiDAR",
+        "Video": "4K 120fps 10-bit 4:2:2 V-Log RAW internal",
+        "Display": "3.2\" sapphire-laminated OLED viewfinder (2100 nits)",
+        "Storage": "Internal 512 GB NVMe + CFexpress Type A bay",
+        "Warranty": "2-Year Optical Body Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "60MP",
+          "label": "Full-Frame"
+        },
+        {
+          "value": "340g",
+          "label": "Body"
+        },
+        {
+          "value": "4K120",
+          "label": "10-Bit RAW"
+        }
+      ],
+      "description": "A pocketable cinematic instrument engineered around a single machined shutter dial, internal 512 GB SSD, and instant depth-mapped LiDAR focus lock—eliminating menu clutter for decisive framing.",
+      "inTheBox": [
+        "AXIS-M Cinema Rangefinder Body",
+        "Machined aluminum lens cap",
+        "2× high-density field batteries",
+        "Woven Paracord wrist strap",
+        "USB-C 20Gbps capture tether"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl09-1",
+          "userId": "usr-seed-12",
+          "author": "Gabriel Chen",
+          "roleLabel": "Cinematographer",
+          "rating": 5,
+          "title": "Built like an heirloom tool, shoots like a cinema rig",
+          "comment": "Internal 512GB NVMe means I never panic over missing cards. The monochrome UI feels calm and purposeful in chaotic daylight shoots.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-11T05:10:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-10",
+      "slug": "cell-240-gan-hub",
+      "sku": "VL-10",
+      "name": "CELL-240 GaN Matrix Hub",
+      "tagline": "240W solid-state Gallium Nitride power station with live OLED wattage rail.",
+      "category": "Power",
+      "priceUSD": 189,
+      "compareAtPriceUSD": 219,
+      "badge": "NEW",
+      "stock": 74,
+      "featured": true,
+      "finishes": [
+        {
+          "name": "Anodized Obsidian",
+          "hex": "#111114",
+          "priceDelta": 0,
+          "skuSuffix": "-OBS"
+        },
+        {
+          "name": "Industrial Silver",
+          "hex": "#BDBFC4",
+          "priceDelta": 15,
+          "skuSuffix": "-SLV"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1564286027156-9ad736dfbbbb?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "CNC ribbed aluminum thermal chassis, flame-retardant silicone base",
+        "Weight": "412 g",
+        "Output": "240 W total continuous across 4 ports",
+        "Ports": "4× USB-C PD 3.1 EPR (up to 140 W single port)",
+        "Telemetry": "Integrated monochrome OLED real-time per-port watt readout",
+        "Thermal": "Active graphene heat-spreader, 38 °C surface ceiling",
+        "Input": "100–240 V universal travel mains (interchangeable plugs)",
+        "Efficiency": "95.4% peak GaN-IV switching efficiency",
+        "Warranty": "3-Year Surge & Power Core Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "240W",
+          "label": "Total Out"
+        },
+        {
+          "value": "4×PD",
+          "label": "USB-C 3.1"
+        },
+        {
+          "value": "38°C",
+          "label": "Peak Core"
+        }
+      ],
+      "description": "Replace four tangled laptop bricks with one ribbed aluminum monolith. CELL-240 negotiates power dynamically every 50 milliseconds and streams live per-port wattage curves directly onto its flush amber OLED strip.",
+      "inTheBox": [
+        "CELL-240 GaN Matrix Hub",
+        "Braided 240W EPR USB-C cable (2.0 m)",
+        "Removable 1.8 m mains cord",
+        "Travel plug set (US / EU / UK / IN)"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl10-1",
+          "userId": "usr-customer-1",
+          "author": "Alex Mercer",
+          "roleLabel": "Verified Owner",
+          "rating": 5,
+          "title": "Finally charges my workstation, display, and phone cold",
+          "comment": "Watching live watt draw on the tiny OLED rail is surprisingly useful for diagnosing bad cables. Runs noticeably cooler than every competing GaN block.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-14T14:40:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-11",
+      "slug": "flux-30-power-pack",
+      "sku": "VL-11",
+      "name": "FLUX-30 Field Power Pack",
+      "tagline": "30,000mAh silicon-carbon battery vault engineered for rugged expeditions.",
+      "category": "Power",
+      "priceUSD": 149,
+      "compareAtPriceUSD": null,
+      "badge": null,
+      "stock": 63,
+      "featured": false,
+      "finishes": [
+        {
+          "name": "Matte Black",
+          "hex": "#141416",
+          "priceDelta": 0,
+          "skuSuffix": "-BLK"
+        },
+        {
+          "name": "Signal Safety",
+          "hex": "#FF4D00",
+          "priceDelta": 15,
+          "skuSuffix": "-SIG"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1644308414543-0f5c949bf3c0?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Bead-blasted aluminum sleeve, shock-absorbing elastomer end-caps",
+        "Weight": "485 g",
+        "Capacity": "30,000 mAh / 99.2 Wh (airline carry-on compliant)",
+        "Connectivity": "2× USB-C (140W in/out), 1× USB-A QC 4.0",
+        "Recharge": "0–80% in 34 minutes (140W bi-directional input)",
+        "Chemistry": "High-density silicon-carbon anode (1,500+ cycles > 85%)",
+        "Ingress": "IP67 sealed dust & 1m water immersion",
+        "Telemetry": "Dot-matrix battery health, temp & time-remaining gauge",
+        "Warranty": "2-Year Cell Integrity Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "30Ah",
+          "label": "Li-SiC"
+        },
+        {
+          "value": "140W",
+          "label": "Bi-Direct"
+        },
+        {
+          "value": "IP67",
+          "label": "Sealed"
+        }
+      ],
+      "description": "Packed just under the 100 Wh aviation limit, FLUX-30 uses next-gen silicon-carbon cells to cram three full laptop recharges into a shock-sealed billet shell that thrives in sub-zero alpine packs or humid transit hubs.",
+      "inTheBox": [
+        "FLUX-30 Field Power Pack",
+        "Waterproof 140W braided USB-C cable (0.6 m)",
+        "Weather-sealed carabiner loop",
+        "Quick spec card"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl11-1",
+          "userId": "usr-seed-13",
+          "author": "Maya Patel",
+          "roleLabel": "Field Producer",
+          "rating": 5,
+          "title": "Survived Iceland rain and charged two camera rigs nonstop",
+          "comment": "The dot-matrix runtime estimate is dead accurate. Recharges fully during lunch break.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-10T05:30:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "prod-vl-12",
+      "slug": "base-t-magcharge-dock",
+      "sku": "VL-12",
+      "name": "BASE-T MagCharge Dock",
+      "tagline": "Tungsten-weighted 3-in-1 Qi2.2 inductive monolith with passive cooling.",
+      "category": "Power",
+      "priceUSD": 229,
+      "compareAtPriceUSD": 269,
+      "badge": "LIMITED",
+      "stock": 5,
+      "featured": false,
+      "finishes": [
+        {
+          "name": "Obsidian Matte",
+          "hex": "#0D0D10",
+          "priceDelta": 0,
+          "skuSuffix": "-OBS"
+        },
+        {
+          "name": "Titanium Frost",
+          "hex": "#A8ABB0",
+          "priceDelta": 25,
+          "skuSuffix": "-TI"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?auto=format&fit=crop&w=1400&q=85",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1400&q=85"
+      ],
+      "specs": {
+        "Materials": "Solid machined aluminum tower, tungsten ballast plate, micro-suede pad",
+        "Weight": "920 g (single-hand magnetic detach stability)",
+        "Output": "25 W Qi2.2 phone + 5 W watch puck + 5 W earbud bay",
+        "Connectivity": "Rear recessed USB-C PD 65W input",
+        "Acoustics": "0 dBA fanless solid-metal heatsink dissipation",
+        "Tilt": "Stepless precision hinge (0° to 65° Standby orientation)",
+        "Ambient": "Dimmer-controlled warm night LED hairline ring",
+        "Alignment": "N54 neodymium 18-magnet concentric ring array",
+        "Warranty": "3-Year Precision Hardware Warranty"
+      },
+      "telemetryHighlights": [
+        {
+          "value": "25W",
+          "label": "Qi2.2 Peak"
+        },
+        {
+          "value": "920g",
+          "label": "Tungsten"
+        },
+        {
+          "value": "0dB",
+          "label": "Passive"
+        }
+      ],
+      "description": "Most magnetic docks lift off the nightstand every time you grab your phone. BASE-T embeds nearly a kilogram of tungsten ballast inside an architectural chamfered block—completely silent, rock-solid, and cool to the touch.",
+      "inTheBox": [
+        "BASE-T MagCharge Dock",
+        "65W low-profile GaN wall adapter",
+        "1.8 m flat braided USB-C cable",
+        "Replacement micro-suede alignment pad"
+      ],
+      "reviews": [
+        {
+          "id": "rev-vl12-1",
+          "userId": "usr-seed-14",
+          "author": "Noah Vance",
+          "roleLabel": "Architect",
+          "rating": 5,
+          "title": "Heavy like sculpture, zero coil whine",
+          "comment": "Snaps cleanly off with one hand every morning without budging a millimeter. The matte chamfered edges look unreal beside dark stone.",
+          "verifiedPurchase": true,
+          "createdAt": "2026-12-23T02:20:00.000Z"
+        }
+      ],
+      "rating": 5,
+      "reviewCount": 1,
+      "createdAt": "2026-11-15T04:30:00.000Z",
+      "updatedAt": "2026-12-28T06:30:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "VALENCE Ops Admin",
+      "email": "admin@valence.tech",
+      "passwordHash": "$2a$10$CrVQRijzuftOkmoibv9GDe9kbHE2aPf1vltKUxuYJxiZ7m4BoC3wi",
+      "role": "admin",
+      "memberTier": "COMMAND",
+      "wishlist": [
+        "prod-vl-01",
+        "prod-vl-05"
+      ],
+      "createdAt": "2026-10-01T03:30:00.000Z"
+    },
+    {
+      "id": "usr-customer-1",
+      "name": "Alex Mercer",
+      "email": "alex@valence.tech",
+      "passwordHash": "$2a$10$tqSEnel6Y40qWJ4Ayw1vTeZbOPMqh.CGZbNCycIQIZHMq1cMpPRWK",
+      "role": "customer",
+      "memberTier": "FOUNDER",
+      "wishlist": [
+        "prod-vl-07",
+        "prod-vl-08"
+      ],
+      "createdAt": "2026-10-31T06:30:00.000Z"
+    },
+    {
+      "id": "usr-4a250d61",
+      "name": "Harsh",
+      "email": "harshbh2006@gmail.com",
+      "passwordHash": "$2a$10$P87QTGNk0Kh3gpzUmmmTLe2ZTBSp7c3ieVeGjHR4CRGVAWm938Flq",
+      "role": "customer",
+      "memberTier": "STANDARD",
+      "wishlist": [],
+      "createdAt": "2026-12-30T11:48:01.676Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "VL-2026-8412",
+      "userId": "usr-customer-1",
+      "guest": false,
+      "customer": {
+        "name": "Alex Mercer",
+        "email": "alex@valence.tech",
+        "phone": "+1 (415) 555-0194"
+      },
+      "shippingAddress": {
+        "line1": "742 Brannan St, Studio 4B",
+        "line2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "postalCode": "94103",
+        "country": "United States"
+      },
+      "items": [
+        {
+          "productId": "prod-vl-01",
+          "slug": "monolith-01-headphones",
+          "sku": "VL-01-BLK",
+          "name": "MONOLITH-01 Reference Headphones",
+          "category": "Audio",
+          "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1400&q=85",
+          "finish": {
+            "name": "Obsidian Matte",
+            "hex": "#141416",
+            "skuSuffix": "-BLK"
+          },
+          "quantity": 1,
+          "unitPriceUSD": 649,
+          "includeWarranty": true,
+          "warrantyUnitUSD": 51.92,
+          "lineTotalUSD": 700.92
+        },
+        {
+          "productId": "prod-vl-10",
+          "slug": "cell-240-gan-hub",
+          "sku": "VL-10-OBS",
+          "name": "CELL-240 GaN Matrix Hub",
+          "category": "Power",
+          "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1400&q=85",
+          "finish": {
+            "name": "Anodized Obsidian",
+            "hex": "#111114",
+            "skuSuffix": "-OBS"
+          },
+          "quantity": 1,
+          "unitPriceUSD": 189,
+          "includeWarranty": false,
+          "warrantyUnitUSD": 0,
+          "lineTotalUSD": 189
+        }
+      ],
+      "pricing": {
+        "itemsSubtotalUSD": 838,
+        "warrantyTotalUSD": 51.92,
+        "subtotalUSD": 889.92,
+        "shippingBaseUSD": 25,
+        "shippingDiscountUSD": 0,
+        "shippingUSD": 25,
+        "discountUSD": 88.99,
+        "totalUSD": 825.93
+      },
+      "promo": {
+        "code": "VALENCE10",
+        "label": "10% Off Entire Order",
+        "discountUSD": 88.99,
+        "shippingDiscountUSD": 0
+      },
+      "paymentMethod": "card",
+      "paymentStatus": "Captured",
+      "status": "Delivered",
+      "trackingNumber": "VL-TRK-8412-9041",
+      "estimatedDelivery": "2026-12-29T12:30:00.000Z",
+      "notes": "Leave at studio concierge desk.",
+      "trackingHistory": [
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-24T04:42:00.000Z",
+          "location": "VALENCE Digital Dispatch",
+          "note": "Order verified and assigned to precision assembly queue."
+        },
+        {
+          "status": "Assembling",
+          "timestamp": "2026-12-25T09:00:00.000Z",
+          "location": "Zurich Micro-Assembly Bay 03",
+          "note": "CNC chassis serialization and acoustic/optical core installation complete."
+        },
+        {
+          "status": "Quality Check",
+          "timestamp": "2026-12-26T04:15:00.000Z",
+          "location": "Metrology & Burn-In Lab",
+          "note": "Passed 12-hour thermal cycling, tolerance verification, and firmware flash."
+        },
+        {
+          "status": "Shipped",
+          "timestamp": "2026-12-27T12:40:00.000Z",
+          "location": "Global Air Cargo Hub",
+          "note": "Sealed in anti-static flight case and handed off to priority courier."
+        },
+        {
+          "status": "Delivered",
+          "timestamp": "2026-12-29T09:52:00.000Z",
+          "location": "Destination Terminal",
+          "note": "Signed receipt confirmed. Warranty telemetry activated."
+        }
+      ],
+      "createdAt": "2026-12-24T04:42:00.000Z",
+      "updatedAt": "2026-12-29T09:52:00.000Z"
+    },
+    {
+      "id": "VL-2026-8459",
+      "userId": "usr-customer-1",
+      "guest": false,
+      "customer": {
+        "name": "Alex Mercer",
+        "email": "alex@valence.tech",
+        "phone": "+1 (415) 555-0194"
+      },
+      "shippingAddress": {
+        "line1": "742 Brannan St, Studio 4B",
+        "line2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "postalCode": "94103",
+        "country": "United States"
+      },
+      "items": [
+        {
+          "productId": "prod-vl-04",
+          "slug": "slate-75-keyboard",
+          "sku": "VL-04-OXD",
+          "name": "SLATE-75 Mechanical Deck",
+          "category": "Computing",
+          "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1400&q=85",
+          "finish": {
+            "name": "Oxide Orange",
+            "hex": "#FF4D00",
+            "skuSuffix": "-OXD"
+          },
+          "quantity": 1,
+          "unitPriceUSD": 394,
+          "includeWarranty": false,
+          "warrantyUnitUSD": 0,
+          "lineTotalUSD": 394
+        }
+      ],
+      "pricing": {
+        "itemsSubtotalUSD": 394,
+        "warrantyTotalUSD": 0,
+        "subtotalUSD": 394,
+        "shippingBaseUSD": 25,
+        "shippingDiscountUSD": 0,
+        "shippingUSD": 25,
+        "discountUSD": 78.8,
+        "totalUSD": 340.2
+      },
+      "promo": {
+        "code": "LAUNCH20",
+        "label": "20% Off Orders Above $300",
+        "discountUSD": 78.8,
+        "shippingDiscountUSD": 0
+      },
+      "paymentMethod": "card",
+      "paymentStatus": "Captured",
+      "status": "Shipped",
+      "trackingNumber": "VL-TRK-8459-3318",
+      "estimatedDelivery": "2027-01-01T11:41:59.008Z",
+      "notes": "",
+      "trackingHistory": [
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-27T05:35:00.000Z",
+          "location": "VALENCE Digital Dispatch",
+          "note": "Order verified and assigned to precision assembly queue."
+        },
+        {
+          "status": "Assembling",
+          "timestamp": "2026-12-28T11:10:00.000Z",
+          "location": "Zurich Micro-Assembly Bay 03",
+          "note": "CNC chassis serialization and acoustic/optical core installation complete."
+        },
+        {
+          "status": "Quality Check",
+          "timestamp": "2026-12-29T07:45:00.000Z",
+          "location": "Metrology & Burn-In Lab",
+          "note": "Passed 12-hour thermal cycling, tolerance verification, and firmware flash."
+        },
+        {
+          "status": "Shipped",
+          "timestamp": "2026-12-29T15:35:00.000Z",
+          "location": "Global Air Cargo Hub",
+          "note": "Sealed in anti-static flight case and handed off to priority courier."
+        }
+      ],
+      "createdAt": "2026-12-27T05:35:00.000Z",
+      "updatedAt": "2026-12-29T15:35:00.000Z"
+    },
+    {
+      "id": "VL-2026-8492",
+      "userId": "usr-customer-1",
+      "guest": false,
+      "customer": {
+        "name": "Alex Mercer",
+        "email": "alex@valence.tech",
+        "phone": "+1 (415) 555-0194"
+      },
+      "shippingAddress": {
+        "line1": "742 Brannan St, Studio 4B",
+        "line2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "postalCode": "94103",
+        "country": "United States"
+      },
+      "items": [
+        {
+          "productId": "prod-vl-07",
+          "slug": "optic-1-spatial-headset",
+          "sku": "VL-07-OBS",
+          "name": "OPTIC-1 Spatial Headset",
+          "category": "Spatial",
+          "image": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=1400&q=85",
+          "finish": {
+            "name": "Matte Obsidian",
+            "hex": "#121215",
+            "skuSuffix": "-OBS"
+          },
+          "quantity": 1,
+          "unitPriceUSD": 1499,
+          "includeWarranty": true,
+          "warrantyUnitUSD": 119.92,
+          "lineTotalUSD": 1618.92
+        }
+      ],
+      "pricing": {
+        "itemsSubtotalUSD": 1499,
+        "warrantyTotalUSD": 119.92,
+        "subtotalUSD": 1618.92,
+        "shippingBaseUSD": 25,
+        "shippingDiscountUSD": 25,
+        "shippingUSD": 0,
+        "discountUSD": 0,
+        "totalUSD": 1618.92
+      },
+      "promo": {
+        "code": "FREESHIP",
+        "label": "Free Express Shipping",
+        "discountUSD": 0,
+        "shippingDiscountUSD": 25
+      },
+      "paymentMethod": "card",
+      "paymentStatus": "Authorized",
+      "status": "Assembling",
+      "trackingNumber": "VL-TRK-8492-7720",
+      "estimatedDelivery": "2027-01-03T11:41:59.008Z",
+      "notes": "Include optical calibration sheet.",
+      "trackingHistory": [
+        {
+          "status": "Confirmed",
+          "timestamp": "2026-12-29T03:50:00.000Z",
+          "location": "VALENCE Digital Dispatch",
+          "note": "Order verified and assigned to precision assembly queue."
+        },
+        {
+          "status": "Assembling",
+          "timestamp": "2026-12-30T05:15:00.000Z",
+          "location": "Zurich Micro-Assembly Bay 03",
+          "note": "CNC chassis serialization and acoustic/optical core installation complete."
+        }
+      ],
+      "createdAt": "2026-12-29T03:50:00.000Z",
+      "updatedAt": "2026-12-30T05:15:00.000Z"
+    }
+  ],
+  "promoCodes": [
+    {
+      "code": "VALENCE10",
+      "type": "percent",
+      "value": 10,
+      "minSubtotalUSD": 0,
+      "label": "10% Off Entire Order",
+      "description": "Apply 10% hardware member discount across any order value.",
+      "active": true
+    },
+    {
+      "code": "LAUNCH20",
+      "type": "percent",
+      "value": 20,
+      "minSubtotalUSD": 300,
+      "label": "20% Off Orders Above $300",
+      "description": "Launch allocation: 20% off qualifying orders above $300.00.",
+      "active": true
+    },
+    {
+      "code": "FREESHIP",
+      "type": "shipping",
+      "value": 25,
+      "minSubtotalUSD": 0,
+      "label": "Free Express Shipping",
+      "description": "Waives the $25.00 priority air-cargo dispatch fee.",
+      "active": true
+    }
+  ]
+}

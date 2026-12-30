@@ -1,0 +1,292 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cream: #F6EEDC;
+  --color-cream-light: #FBF7EE;
+  --color-cream-dark: #ECE0C6;
+  --color-tomato: #E95D3F;
+  --color-tomato-dark: #CF482C;
+  --color-electric: #244DB7;
+  --color-electric-dark: #1B3A8C;
+  --color-pistachio: #D6E6A4;
+  --color-blush: #E8A9B8;
+  --color-espresso: #292820;
+  --color-espresso-muted: #5D5A4E;
+  --color-line: rgba(41, 40, 32, 0.14);
+  --color-white: #FFFFFF;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius-soft: 2px;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    overflow-x: clip;
+    min-height: 100vh;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-electric);
+    outline-offset: 2px;
+  }
+}
+
+/* Fluid Editorial Typography Helpers */
+.text-hero {
+  font-size: clamp(3.15rem, 8.2vw, 7.25rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.text-display-lg {
+  font-size: clamp(2.5rem, 5.8vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+
+.text-display-md {
+  font-size: clamp(2rem, 4.2vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.text-display-sm {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+.font-italic-editorial {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}
+
+/* Editorial Micro Label */
+.editorial-label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+/* Fine Hairline Dividers */
+.hairline-top {
+  border-top: 1px solid var(--color-line);
+}
+.hairline-bottom {
+  border-bottom: 1px solid var(--color-line);
+}
+.hairline-border {
+  border: 1px solid var(--color-line);
+}
+
+/* Editorial Image Reveal Wrapper */
+.img-frame {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-cream-dark);
+}
+
+.img-frame img {
+  transition: transform 0.85s var(--ease-editorial), opacity 0.65s var(--ease-editorial);
+}
+
+.group:hover .img-frame img.img-zoom {
+  transform: scale(1.045);
+}
+
+/* Underline Arrow Link */
+.link-editorial {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding-bottom: 0.25rem;
+}
+
+.link-editorial::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: currentColor;
+  transform-origin: left;
+  transition: transform 0.4s var(--ease-editorial);
+}
+
+.link-editorial:hover::after {
+  transform: scaleX(0.35);
+}
+
+/* Announcement Marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle organic grain overlay (barely perceptible editorial paper texture) */
+.paper-texture {
+  background-image: radial-gradient(rgba(41, 40, 32, 0.03) 0.5px, transparent 0.5px);
+  background-size: 14px 14px;
+}
+
+/* Hide scrollbars cleanly for horizontal rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Arch Mask */
+.arch-top {
+  border-radius: 999px 999px 0 0;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track {
+    animation: none;
+  }
+  .img-frame img,
+  .link-editorial::after {
+    transition: none !important;
+  }
+}
+
+/* Page entry subtle fade */
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: page-fade-in 0.55s var(--ease-editorial) both;
+}
+
+/* Custom Button Fill Wipe */
+.btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background-color: var(--color-tomato);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 1rem 1.85rem;
+  transition: background-color 0.35s var(--ease-editorial), transform 0.25s var(--ease-editorial);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-espresso);
+}
+
+.btn-primary:active {
+  transform: scale(0.985);
+}
+
+.btn-espresso {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background-color: var(--color-espresso);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 1rem 1.85rem;
+  transition: background-color 0.35s var(--ease-editorial), color 0.35s var(--ease-editorial), transform 0.25s var(--ease-editorial);
+}
+
+.btn-espresso:hover {
+  background-color: var(--color-electric);
+  color: #FFFFFF;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border: 1px solid var(--color-espresso);
+  background-color: transparent;
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.85rem;
+  transition: background-color 0.35s var(--ease-editorial), color 0.35s var(--ease-editorial);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-espresso);
+  color: var(--color-cream);
+}

@@ -1,0 +1,25 @@
+{
+  "name": "valence-commerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VALENCE® — Precision Industrial Hardware | Full-stack e-commerce monorepo",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c \"#FF4D00,#F4F4F0\" \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "start": "npm --workspace=server run start",
+    "build": "npm --workspace=client run build",
+    "preview": "npm --workspace=client run preview",
+    "seed": "npm --workspace=server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

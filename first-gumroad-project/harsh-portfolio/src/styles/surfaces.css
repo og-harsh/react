@@ -1,0 +1,146 @@
+/* ==========================================================================
+   Reference Surface Treatments, Typography Primitives & Portal Masks
+   ========================================================================== */
+
+/* Atmospheric gradients & alternating chapter bands */
+.bg-hero-atmosphere {
+  background:
+    radial-gradient(60% 55% at 52% 46%, rgba(99, 140, 255, 0.16) 0%, rgba(13, 16, 24, 0) 70%),
+    linear-gradient(180deg, #0d1018 0%, #08090d 100%);
+}
+
+.bg-sky-statement {
+  background: linear-gradient(
+    180deg,
+    var(--color-blue-cerulean) 0%,
+    #4c8beb 44%,
+    var(--color-blue-ice) 100%
+  );
+}
+
+.bg-about-sky {
+  background: linear-gradient(
+    180deg,
+    #b7cde4 0%,
+    var(--color-surface-sky-light) 55%,
+    #aec4dc 100%
+  );
+}
+
+.bg-journey-atmosphere {
+  background:
+    radial-gradient(58% 65% at 28% 54%, rgba(255, 255, 255, 0.45) 0%, rgba(191, 216, 243, 0) 70%),
+    linear-gradient(180deg, #5a96e8 0%, #98c1ec 48%, #c9def3 100%);
+}
+
+.bg-ivory-paper {
+  background-color: var(--color-surface-ivory);
+  color: var(--color-text-ink);
+}
+
+.bg-obsidian-grid {
+  background-color: var(--color-bg-primary);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.bg-contact-atmosphere {
+  background:
+    radial-gradient(45% 50% at 14% 88%, rgba(165, 200, 255, 0.22) 0%, rgba(8, 9, 13, 0) 72%),
+    linear-gradient(180deg, #0b0e16 0%, #08090d 100%);
+}
+
+/* Editorial typography utilities */
+.display-editorial {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.028em;
+  line-height: 0.98;
+}
+
+.display-italic-accent {
+  font-style: italic;
+  color: var(--color-accent-light);
+}
+
+.display-italic-ink {
+  font-style: italic;
+  color: #3567b8;
+}
+
+/* Dot-prefixed uppercase mono eyebrow (e.g. "• ABOUT ME") */
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.section-eyebrow::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: currentColor;
+  opacity: 0.8;
+}
+
+.section-eyebrow--ink {
+  color: rgba(17, 21, 32, 0.58);
+}
+
+/* Signature pill CTA with circular dark arrow badge (Hero & Contact) */
+.pill-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.375rem 1.35rem 0.375rem 0.375rem;
+  border-radius: 9999px;
+  background-color: #f3f5fa;
+  color: #0b0e16;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition:
+    transform 0.35s var(--ease-expo-out),
+    background-color 0.25s ease,
+    box-shadow 0.35s var(--ease-expo-out);
+}
+
+.pill-cta:hover {
+  transform: translateY(-1px);
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(99, 140, 255, 0.22);
+}
+
+.pill-cta-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  background-color: #0b0e16;
+  color: #f5f7fa;
+  transition: transform 0.35s var(--ease-expo-out);
+}
+
+.pill-cta:hover .pill-cta-badge {
+  transform: translateX(2px);
+}
+
+/* Shared editorial arch silhouette */
+.arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}
